@@ -65,6 +65,7 @@ Curated list of awesome esoteric programming languages, resources and related pr
 * [Omgrofl](https://esolangs.org/wiki/Omgrofl) - Syntax resembling Internet slang.
 * [Ook!](http://www.dangermouse.net/esoteric/ook.html) - Brainfuck-based language, where the commands are orangutan words.
 * [Orca](https://hundredrabbits.itch.io/orca) - Livecoding environment to quickly create procedural audio sequencers.
+* [Past Forever](https://github.com/connabyss/past-forever) - Loops that never end still return an exact answer, computed in the 10-adic numbers.
 * [Piet](http://www.dangermouse.net/esoteric/piet.html) -  Language in which programs look like abstract paintings using colors as code. Named after Piet Mondrian.
 * [RASEL](https://github.com/Nakilon/rasel) - Fungeoid with no limits on program space, float precision, and with a bit of random access to stack.
 * [reMorse](http://esolangs.org/wiki/reMorse) - Morse-styled language.
